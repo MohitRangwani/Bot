@@ -164,7 +164,7 @@ def send_telegram_alert(stock, signal_type, price, ist_time_str):
     payload = {"chat_id": CHAT_ID, "text": message, "parse_mode": "Markdown"}
 
     try:
-        res = requests.post(url, data=payload, timeout=10,proxies=proxies)
+        res = requests.post(url, data=payload, timeout=10)
         if res.status_code == 200:
             print(f"[+] Alert sent successfully for {stock} ({ist_time_str})")
         else:
