@@ -10,11 +10,12 @@ from pathlib import Path
 from dotenv import load_dotenv
 import pyotp
 from dhanhq import DhanContext, dhanhq
+from dotenv import load_dotenv
 
 # ==============================================================================
 # 1. CONFIGURATION & CREDENTIALS (loaded from ~/alert_bot/.env)
 # ==============================================================================
-load_dotenv("/home/mohitrangwani/alert_bot/.env")
+load_dotenv()
 
 DHAN_CLIENT_ID = os.getenv("DHAN_CLIENT_ID")
 DHAN_PIN = os.getenv("DHAN_PIN")
