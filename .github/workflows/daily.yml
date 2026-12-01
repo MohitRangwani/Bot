@@ -28,4 +28,4 @@ jobs:
           pip install requests numpy pandas pytz python-dotenv pyotp dhanhq
 
       - name: Run Python script
-        run: python main.py
+        run: python -u main.py
